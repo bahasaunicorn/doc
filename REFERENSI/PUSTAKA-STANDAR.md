@@ -85,3 +85,14 @@ Gunakan tiga kategori dokumentasi:
 - **Terdata / menunggu porting:** nama atau API sudah dicatat, tetapi impor runtime belum boleh dianggap berfungsi.
 
 Status hanya boleh dinaikkan setelah implementasi dan pengujian seluruh API dalam lingkup yang dinyatakan selesai.
+
+
+## 7. Katalog lengkap per ruang nama
+
+Katalog per ruang nama menampilkan seluruh modul dan metadata API yang tercatat pada manifest sumber:
+
+- [Katalog standar](KATALOG-STANDAR.md) — 226 modul.
+- [Katalog Linux](KATALOG-LINUX.md) — 132 modul.
+- [Katalog platform](KATALOG-PLATFORM.md) — 83 modul.
+
+Jumlah total: **441 modul**. Rincian fungsi merupakan inventaris API yang tercatat, bukan pernyataan bahwa semuanya telah tersedia di runtime. Periksa nilai status setiap modul sebelum menggunakannya.

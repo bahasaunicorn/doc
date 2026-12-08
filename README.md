@@ -32,6 +32,14 @@ Selamat datang di pusat dokumentasi VieUnicorn 26. Repositori ini memuat panduan
 | Melihat pekerjaan berikutnya | [Peta jalan](STATUS/PETA-JALAN.md) |
 | Memahami istilah teknis | [Glosarium](GLOSARIUM.md) |
 
+## Katalog seluruh modul
+
+- [Katalog modul standar (226)](REFERENSI/KATALOG-STANDAR.md)
+- [Katalog modul Linux (132)](REFERENSI/KATALOG-LINUX.md)
+- [Katalog modul platform (83)](REFERENSI/KATALOG-PLATFORM.md)
+
+Seluruh 441 entri menampilkan deskripsi, API terdata, serta status manifest. Entri katalog tidak otomatis berarti API runtime tersedia.
+
 ## Dokumentasi pengembangan
 
 - [Pengujian dan validasi](PENGEMBANGAN/PENGUJIAN-DAN-VALIDASI.md)
